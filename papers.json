@@ -15,6 +15,21 @@
     "detail": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation."
   },
   {
+    "id": "scalediag",
+    "category": "agents",
+    "title": "ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding",
+    "authors": "Chen Liu, Zhen Fang, Xin Yu, Dadong Wang, Ling Chen",
+    "venue": "ICDM@D2AI 2026 · Best Paper Award",
+    "image": "https://arxiv.org/html/2611.25297v1/teaser.png",
+    "summary": "Studies how visual zoom, target descriptions, and repeated sampling affect GUI grounding across five benchmarks.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.25297",
+      "Code": "https://github.com/YenanLiu/ScaleDiag"
+    },
+    "first_author": true,
+    "detail": "Studies how visual zoom, target descriptions, and repeated sampling affect GUI grounding across five benchmarks."
+  },
+  {
     "id": "opengcua",
     "category": "agents",
     "title": "OpenGCUA: Toward a Fully Open Stack for Generalist Computer Use",
@@ -40,7 +55,8 @@
     "detail": "Reusing intermediate visual evidence within a single forward pass for accurate, efficient GUI grounding.",
     "links": {
       "Paper": "https://aclanthology.org/2026.emnlp-main.843/",
-      "arXiv": "https://arxiv.org/abs/2606.30084"
+      "arXiv": "https://arxiv.org/abs/2606.30084",
+      "Code": "https://github.com/YenanLiu/InnerZoom"
     },
     "first_author": true
   },
