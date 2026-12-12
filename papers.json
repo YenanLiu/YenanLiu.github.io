@@ -248,7 +248,7 @@
     "title": "CPT-VR: Improving Surface Rendering via Closest Point Transform with View-Reflection Appearance",
     "authors": "Zhipeng Hu, Yongqiang Zhang, Chen Liu, Lincheng Li, Sida Peng, Xiaowei Zhou, Changjie Fan, Xin Yu",
     "venue": "ECCV 2024",
-    "image": null,
+    "image": "CPT-VR.png",
     "summary": "Uses closest point transforms and view-reflection cues to reconstruct complex 3D surfaces with specular highlights.",
     "links": {
       "Paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09272.pdf"
