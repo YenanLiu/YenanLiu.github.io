@@ -46,21 +46,6 @@
     "detail": "Studies how visual zoom, target descriptions, and repeated sampling affect GUI grounding across five benchmarks."
   },
   {
-    "id": "satebench",
-    "category": "understanding",
-    "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
-    "authors": "Tianchen Guo, Tengyue Zhang, Chen Liu, Ling Chen, Xin Yu",
-    "venue": "WACV 2027",
-    "image": "satebench.png",
-    "summary": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation.",
-    "first_author": false,
-    "links": {
-      "Paper": "https://openreview.net/forum?id=KFOFuaIl9C",
-      "PDF": "https://openreview.net/pdf?id=KFOFuaIl9C"
-    },
-    "detail": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation."
-  },
-  {
     "id": "opengcua",
     "category": "agents",
     "title": "OpenGCUA: Toward a Fully Open Stack for Generalist Computer Use",
@@ -151,6 +136,21 @@
     "first_author": false,
     "co_first": false,
     "image": "cocogesture.png"
+  },
+  {
+    "id": "satebench",
+    "category": "understanding",
+    "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
+    "authors": "Tianchen Guo, Tengyue Zhang, Chen Liu, Ling Chen, Xin Yu",
+    "venue": "WACV 2027",
+    "image": "satebench.png",
+    "summary": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation.",
+    "first_author": false,
+    "links": {
+      "Paper": "https://openreview.net/forum?id=KFOFuaIl9C",
+      "PDF": "https://openreview.net/pdf?id=KFOFuaIl9C"
+    },
+    "detail": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation."
   },
   {
     "id": "cvbench",
