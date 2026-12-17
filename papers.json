@@ -35,7 +35,7 @@
     "category": "agents",
     "title": "ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding",
     "authors": "Chen Liu, Zhen Fang, Xin Yu, Dadong Wang, Ling Chen",
-    "venue": "ICDM@D2AI 2026 · Best Paper Award",
+    "venue": "ICDM@D2AI 2026 · 🏆 Best Paper Award",
     "image": "https://arxiv.org/html/2611.25297v1/teaser.png",
     "summary": "Studies how visual zoom, target descriptions, and repeated sampling affect GUI grounding across five benchmarks.",
     "links": {
