@@ -1,7 +1,7 @@
 file,bytes,referenced_in_html
 assets/addlight.png,228040,True
 assets/alibaba.ico,1406,False
-assets/atmem.png,378048,True
+assets/atmem.png,378048,False
 assets/avsc.png,877510,True
 assets/ba-lrm.png,49412,True
 assets/bavs.jpg,183095,True
@@ -10,6 +10,7 @@ assets/cocogesture.png,1079744,True
 assets/csiro.png,4040,True
 assets/cvbench.png,651008,True
 assets/ddeseg.png,191601,True
+assets/domes.svg,41520,True
 assets/ds4d.gif,3027784,True
 assets/ds4d.png,820899,False
 assets/efdet.png,159385,True
