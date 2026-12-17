@@ -288,6 +288,40 @@
     "first_author": false
   },
   {
+    "id": "abaw7-mtl",
+    "category": "human",
+    "title": "Affective Behaviour Analysis via Progressive Learning",
+    "authors": "Chen Liu*, Wei Zhang*, Feng Qiu, Lincheng Li, Dadong Wang, Xin Yu",
+    "venue": "ECCV 2024 Workshops · 1st Place, ABAW Multi-Task Learning",
+    "image": "https://arxiv.org/html/2407.16945v3/pipeline_track1.png",
+    "summary": "The model first learns three facial analysis tasks separately, then combines their features to estimate valence and arousal, classify expressions and detect facial action units.",
+    "links": {
+      "Paper": "https://doi.org/10.1007/978-3-031-91581-9_26",
+      "PDF": "https://arxiv.org/pdf/2407.16945",
+      "Code": "https://github.com/YenanLiu/ABAW7th"
+    },
+    "first_author": true,
+    "co_first": true,
+    "detail": "The model first learns three facial analysis tasks separately, then combines their features to estimate valence and arousal, classify expressions and detect facial action units."
+  },
+  {
+    "id": "abaw7-ce",
+    "category": "human",
+    "title": "Compound Expression Recognition via Curriculum Learning",
+    "authors": "Chen Liu*, Feng Qiu*, Wei Zhang, Lincheng Li, Dadong Wang, Xin Yu",
+    "venue": "ECCV 2024 Workshops · 1st Place, ABAW Compound Expression Recognition",
+    "image": "https://arxiv.org/html/2503.07969v1/pipeline_track2.png",
+    "summary": "The model learns basic facial expressions first, then trains on examples created with CutMix and Mixup to recognize compound expressions.",
+    "links": {
+      "Paper": "https://doi.org/10.1007/978-3-031-91581-9_20",
+      "PDF": "https://arxiv.org/pdf/2503.07969",
+      "Code": "https://github.com/YenanLiu/ABAW7th"
+    },
+    "first_author": true,
+    "co_first": true,
+    "detail": "The model learns basic facial expressions first, then trains on examples created with CutMix and Mixup to recognize compound expressions."
+  },
+  {
     "id": "bavs",
     "category": "avs",
     "title": "BAVS: Bootstrapping Audio-Visual Segmentation by Integrating Foundation Knowledge",
