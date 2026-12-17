@@ -1,5 +1,20 @@
 [
   {
+    "id": "domes",
+    "category": "agents",
+    "title": "Remembering What to Act On: Object-Centric Execution State for Mobile GUI Agents",
+    "authors": "Chen Liu, Ling Chen, Hanzhang Zhou, Xu Zhang, Quyu Kong, Panrong Tong, Wenhao Wang, Xin Yu, Steven Hoi, Yue Wang",
+    "venue": "ICLR 2027",
+    "image": "domes.svg",
+    "summary": "DOMES helps mobile GUI agents track each task object’s data, constraints, and progress across steps.",
+    "detail": "DOMES helps mobile GUI agents track each task object’s data, constraints, and progress across steps.",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=TOFF9SNP4E",
+      "Code": "https://github.com/YenanLiu/DOMES-UI-ICLR27"
+    },
+    "first_author": true
+  },
+  {
     "id": "satebench",
     "category": "understanding",
     "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
@@ -57,20 +72,6 @@
       "Paper": "https://aclanthology.org/2026.emnlp-main.843/",
       "arXiv": "https://arxiv.org/abs/2606.30084",
       "Code": "https://github.com/YenanLiu/InnerZoom"
-    },
-    "first_author": true
-  },
-  {
-    "id": "atmem",
-    "category": "agents",
-    "title": "What Memory Do GUI Agents Really Need? From Passive Records to Active Task-Driving States",
-    "authors": "Chen Liu, Ling Chen, Hanzhang Zhou, Xu Zhang, Quyu Kong, Panrong Tong, Wenhao Wang, Xin Yu, Steven Hoi, Yue Wang",
-    "venue": "Preprint · 2026",
-    "image": "atmem.png",
-    "summary": "ATMem turns passive interaction records into active task-driving memory for long-horizon GUI agents.",
-    "detail": "ATMem turns passive interaction records into active task-driving memory for long-horizon GUI agents.",
-    "links": {
-      "Paper": "https://arxiv.org/abs/2606.31612"
     },
     "first_author": true
   },
