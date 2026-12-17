@@ -15,19 +15,20 @@
     "first_author": true
   },
   {
-    "id": "satebench",
-    "category": "understanding",
-    "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
-    "authors": "Tianchen Guo, Tengyue Zhang, Chen Liu, Ling Chen, Xin Yu",
-    "venue": "WACV 2027",
-    "image": "satebench.png",
-    "summary": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation.",
-    "first_author": false,
+    "id": "innerzoom",
+    "category": "agents",
+    "title": "One Forward Beats Two: InnerZoom for Accurate and Efficient GUI Grounding",
+    "authors": "Chen Liu, Ling Chen, Hanzhang Zhou, Liangyu Chen, Chenglin Cai, Xin Yu, Steven Hoi, Yue Wang",
+    "venue": "EMNLP 2026",
+    "image": "innerzoom.png",
+    "summary": "Reusing intermediate visual evidence within a single forward pass for accurate, efficient GUI grounding.",
+    "detail": "Reusing intermediate visual evidence within a single forward pass for accurate, efficient GUI grounding.",
     "links": {
-      "Paper": "https://openreview.net/forum?id=KFOFuaIl9C",
-      "PDF": "https://openreview.net/pdf?id=KFOFuaIl9C"
+      "Paper": "https://aclanthology.org/2026.emnlp-main.843/",
+      "arXiv": "https://arxiv.org/abs/2606.30084",
+      "Code": "https://github.com/YenanLiu/InnerZoom"
     },
-    "detail": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation."
+    "first_author": true
   },
   {
     "id": "scalediag",
@@ -45,6 +46,21 @@
     "detail": "Studies how visual zoom, target descriptions, and repeated sampling affect GUI grounding across five benchmarks."
   },
   {
+    "id": "satebench",
+    "category": "understanding",
+    "title": "Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration?",
+    "authors": "Tianchen Guo, Tengyue Zhang, Chen Liu, Ling Chen, Xin Yu",
+    "venue": "WACV 2027",
+    "image": "satebench.png",
+    "summary": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation.",
+    "first_author": false,
+    "links": {
+      "Paper": "https://openreview.net/forum?id=KFOFuaIl9C",
+      "PDF": "https://openreview.net/pdf?id=KFOFuaIl9C"
+    },
+    "detail": "SATEBench evaluates human-centric spatial understanding through active exocentric exploration, contrasting multi-turn view selection with passive multi-view observation."
+  },
+  {
     "id": "opengcua",
     "category": "agents",
     "title": "OpenGCUA: Toward a Fully Open Stack for Generalist Computer Use",
@@ -58,22 +74,6 @@
       "Project": "https://tongyi-mai.github.io/OpenGCUA/"
     },
     "first_author": false
-  },
-  {
-    "id": "innerzoom",
-    "category": "agents",
-    "title": "One Forward Beats Two: InnerZoom for Accurate and Efficient GUI Grounding",
-    "authors": "Chen Liu, Ling Chen, Hanzhang Zhou, Liangyu Chen, Chenglin Cai, Xin Yu, Steven Hoi, Yue Wang",
-    "venue": "EMNLP 2026",
-    "image": "innerzoom.png",
-    "summary": "Reusing intermediate visual evidence within a single forward pass for accurate, efficient GUI grounding.",
-    "detail": "Reusing intermediate visual evidence within a single forward pass for accurate, efficient GUI grounding.",
-    "links": {
-      "Paper": "https://aclanthology.org/2026.emnlp-main.843/",
-      "arXiv": "https://arxiv.org/abs/2606.30084",
-      "Code": "https://github.com/YenanLiu/InnerZoom"
-    },
-    "first_author": true
   },
   {
     "id": "mobileworld",
